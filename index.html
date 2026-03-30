@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech 2026</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+display:flex;
+background:#f4f6fb;
+}
+
+/* MENU */
+
+.sidebar{
+width:230px;
+background:#111827;
+color:white;
+height:100vh;
+padding:25px;
+position:fixed;
+}
+
+.sidebar li{
+list-style:none;
+padding:12px;
+cursor:pointer;
+border-radius:6px;
+}
+
+.sidebar li:hover{
+background:#2563eb;
+}
+
+/* MAIN */
+
+.main{
+margin-left:230px;
+padding:30px;
+width:100%;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+margin-bottom:20px;
+}
+
+/* MAPA */
+
+.techmap{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+margin-top:20px;
+}
+
+.tech{
+background:#2563eb;
+color:white;
+padding:15px 25px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.tech:hover{
+transform:scale(1.05);
+}
+
+/* CONTEÚDO */
+
+.conteudo{
+display:none;
+margin-top:20px;
+}
+
+.conteudo.active{
+display:block;
+}
+
+/* LISTA */
+
+ul{
+margin-top:10px;
+}
+
+li{
+margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Tech 2026</h2>
+
+<ul>
+<li onclick="mostrar('fundamentos')">Fundamentos</li>
+<li onclick="mostrar('gestao')">Gestão</li>
+<li onclick="mostrar('mercado')">Mercado Digital</li>
+<li onclick="mostrar('tendencias')">Tendências</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Mapa Tecnológico Interativo</h1>
+
+<div class="card">
+
+<div class="techmap">
+
+<div class="tech" onclick="mostrar('fundamentos')">Fundamentos Tecnológicos</div>
+<div class="tech" onclick="mostrar('gestao')">Gestão e Ferramentas</div>
+<div class="tech" onclick="mostrar('mercado')">Mercado Digital</div>
+<div class="tech" onclick="mostrar('tendencias')">Tendências 2026</div>
+
+</div>
+
+
+<!-- FUNDAMENTOS -->
+
+<div id="fundamentos" class="conteudo">
+
+<h2>Fundamentos Tecnológicos</h2>
+
+<ul>
+
+<li>
+<strong>Sistemas Computacionais</strong>  
+Conjunto de componentes que permitem o funcionamento de computadores, incluindo processamento, memória e armazenamento.
+</li>
+
+<li>
+<strong>Hardware e Software</strong>  
+Hardware são as partes físicas do computador, enquanto software são os programas e sistemas que executam tarefas.
+</li>
+
+<li>
+<strong>Redes e Internet</strong>  
+Tecnologias que conectam computadores e dispositivos, permitindo comunicação, compartilhamento de dados e acesso à internet.
+</li>
+
+<li>
+<strong>Cloud Computing</strong>  
+Uso de servidores online para armazenamento de dados, processamento e colaboração, sem depender apenas de computadores locais.
+</li>
+
+</ul>
+
+</div>
+
+
+<!-- GESTÃO -->
+
+<div id="gestao" class="conteudo">
+
+<h2>Gestão e Ferramentas</h2>
+
+<ul>
+
+<li>
+<strong>Softwares de Escritório</strong>  
+Ferramentas como editores de texto, apresentações e documentos que auxiliam na produtividade diária.
+</li>
+
+<li>
+<strong>Planilhas e análise de dados</strong>  
+Uso de planilhas para organizar, calcular e analisar informações importantes para a empresa.
+</li>
+
+<li>
+<strong>ERP</strong>  
+Sistema que integra os processos da empresa como vendas, estoque, financeiro e produção.
+</li>
+
+<li>
+<strong>CRM</strong>  
+Ferramenta usada para gerenciar o relacionamento com clientes e melhorar atendimento e marketing.
+</li>
+
+</ul>
+
+</div>
+
+
+<!-- MERCADO -->
+
+<div id="mercado" class="conteudo">
+
+<h2>Mercado Digital</h2>
+
+<ul>
+
+<li>
+<strong>E-commerce</strong>  
+Plataformas de venda online onde empresas comercializam produtos ou serviços pela internet.
+</li>
+
+<li>
+<strong>Marketplace</strong>  
+Ambientes digitais que conectam vários vendedores e compradores em um único site ou aplicativo.
+</li>
+
+<li>
+<strong>SaaS</strong>  
+Software como serviço disponibilizado online, acessado via navegador sem instalação.
+</li>
+
+<li>
+<strong>Infoprodutos</strong>  
+Produtos digitais como cursos, ebooks e treinamentos vendidos online.
+</li>
+
+</ul>
+
+</div>
+
+
+<!-- TENDÊNCIAS -->
+
+<div id="tendencias" class="conteudo">
+
+<h2>Tendências Tecnológicas 2026</h2>
+
+<ul>
+
+<li>
+<strong>Inteligência Artificial</strong>  
+Tecnologia que permite que máquinas aprendam, analisem dados e tomem decisões automatizadas.
+</li>
+
+<li>
+<strong>Cibersegurança</strong>  
+Conjunto de práticas e ferramentas usadas para proteger sistemas e dados contra ataques digitais.
+</li>
+
+<li>
+<strong>LGPD</strong>  
+Lei Geral de Proteção de Dados que regula o uso e armazenamento de informações pessoais.
+</li>
+
+<li>
+<strong>Hiperautomação</strong>  
+Uso de várias tecnologias para automatizar processos empresariais complexos.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+document.querySelectorAll(".conteudo").forEach(sec=>{
+sec.classList.remove("active")
+})
+
+document.getElementById(id).classList.add("active")
+
+}
+
+</script>
+
+</body>
+</html>
